@@ -1,0 +1,4 @@
+.venv/
+out/
+train.log
+__pycache__/
